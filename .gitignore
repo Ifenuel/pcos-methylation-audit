@@ -1,0 +1,21 @@
+data/
+*.rds
+*.RDS
+*.Rds
+*.idat
+*.idat.gz
+*.idat.bz2
+*.tar
+*.tar.gz
+
+# Third-party biomarker coefficients and R/Python working files
+weights/
+renv/library/
+renv/staging/
+.Rhistory
+.RData
+.Rproj.user/
+__pycache__/
+*.pyc
+*.part
+.DS_Store
