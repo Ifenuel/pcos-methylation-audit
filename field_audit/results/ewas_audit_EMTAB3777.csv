@@ -1,0 +1,5 @@
+dataset,model,n_samples,n_probes,dmps_fdr05,dmps_nom05,min_fdr,lambda,note
+E-MTAB-3777,Naive EWAS (M-values),24,361458,0,8889,0.999986894331334,0.699173591452797,Unadjusted processed GenomeStudio matrix
+E-MTAB-3777,Naive EWAS (Beta-values),24,361458,0,7685,0.999994407319667,0.697382475604328,Unadjusted processed GenomeStudio matrix
+E-MTAB-3777,File-batch adjusted (~ diagnosis + file_batch),24,361458,0,8805,0.999965762100669,0.722210890092161,"Adjusted for file_batch a/b (Fisher p=1.000, V=0.084)"
+E-MTAB-3777,Covariate adjusted (~ diagnosis + file_batch + age + bmi),24,361458,0,9045,0.999996764672127,0.679190648280441,Adjusted for file_batch + age + BMI

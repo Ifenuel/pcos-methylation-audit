@@ -1,0 +1,7 @@
+dataset,model,n_samples,n_probes,dmps_fdr05,dmps_nom05,min_fdr,lambda,note
+E-MTAB-6672,Naive EWAS (M-values),32,815182,6067,95982,1.04413590178331e-06,1.48015843398544,Unadjusted; completely confounded with BeadChip slide
+E-MTAB-6672,Naive EWAS (Beta-values),32,815182,5138,90184,4.37989444994206e-07,1.42174103170019,Unadjusted; completely confounded with BeadChip slide
+E-MTAB-6672,Slide fixed-effect (~ diagnosis + slide),32,815182,,,,,"Inestimable (rank-deficient; Cramers V = 1.000, 0 df for diagnosis)"
+E-MTAB-6672,Slide random-effect (limma duplicateCorrelation),32,815182,7249,99943,6.91043087556363e-07,1.5241598773269,Slide ICC = -0.0040 (note: only 2 slides per group)
+E-MTAB-6672,"Within-PCOS pure slide effect (2 slides, n=16)",16,815182,0,42348,0.11567693302259,0.969620330145143,Pure technical difference between the two all-PCOS slides
+E-MTAB-6672,"Within-Control pure slide effect (2 slides, n=16)",16,815182,0,71298,0.111603636068078,1.67363826028019,Pure technical difference between the two all-Control slides
